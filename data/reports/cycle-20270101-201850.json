@@ -1,0 +1,57 @@
+{
+  "started": "2027-01-01T20:18:50",
+  "sources": {
+    "used": 0,
+    "ok": 0,
+    "not_working": {},
+    "none_reachable": false,
+    "skipped": {}
+  },
+  "runs": [
+    {
+      "kind": "search",
+      "status": "failed",
+      "error": "Could not start a browser (module 'os' has no attribute 'geteuid'). Run: playwright install chromium"
+    },
+    {
+      "kind": "emails",
+      "status": "done",
+      "error": ""
+    },
+    {
+      "kind": "replies",
+      "status": "done",
+      "error": ""
+    }
+  ],
+  "jobs": {
+    "new": 0,
+    "duplicates": 0,
+    "filtered_out": 0,
+    "filtered_top_reasons": {}
+  },
+  "applied": {
+    "count": 0,
+    "examples": []
+  },
+  "not_applied": {
+    "count": 0,
+    "top_reasons": []
+  },
+  "blocked": {
+    "count": 0,
+    "items": []
+  },
+  "emails": {
+    "sent": 0,
+    "checked": 0,
+    "found": 0,
+    "pending_or_failed": 0,
+    "pending_top_reasons": []
+  },
+  "replies": {
+    "replies": 0,
+    "bounces": 0,
+    "note": ""
+  }
+}
